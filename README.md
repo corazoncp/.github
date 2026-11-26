@@ -17,11 +17,12 @@ The initiative bridges personal accompaniment, energetic body therapies, conscio
 
 | Repository | Status | Purpose | Primary Channel / Target |
 | :--- | :--- | :--- | :--- |
-| [`.profile`](./) | **Active Hub** | Sovereign organization hub, shared discovery, specs, and roadmap | Gitea Org Profile / GitHub `.github` |
-| [`corazoncp-landing`](https://gitea.roadtotech.me/corazoncp/corazoncp-landing) | **In Progress** | Public-facing landing page (Slices 1–5) | Static Web / Cloudflare Pages |
+| [`.github`](./) | **Active Hub** | Organization hub, shared discovery, specs, and roadmap | GitHub Org Profile / Gitea `.profile` mirror |
+| [`corazoncp-landing`](https://github.com/corazoncp/corazoncp-landing) | **In Progress** | Public-facing landing page (Slices 1–5) | Static Web / Cloudflare Pages |
+| [`zoom-sched-poc`](https://github.com/corazoncp/zoom-sched-poc) | **POC / In Review** | 3-screen Zoom Server-to-Server OAuth scheduling proof-of-concept | Single-container Flask / Homelab |
 | `corazoncp-api` | *Deferred* | Future appointment scheduling engine & calendar integration | FastAPI Backend (Milestone 2) |
 
-- **Organization Kanban Board:** [El Corazón como Portal — Roadmap](https://gitea.roadtotech.me/corazoncp/-/projects/5)
+- **Organization Kanban Board:** [El Corazón como Portal — Roadmap](https://github.com/orgs/corazoncp/projects/1)
 
 ---
 
