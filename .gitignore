@@ -1,5 +1,6 @@
 # Independent sub-repositories (tracked separately)
-corazoncp-landing/
+landing/
+drive/
 awwwards-testing/
 zoom-sched-poc/
 
