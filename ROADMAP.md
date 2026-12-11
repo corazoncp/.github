@@ -44,6 +44,10 @@ Target: Launch a responsive, aesthetic landing page driving inquiries to WhatsAp
     - Re-crop Barras de Access® photo (`IMG_0455.HEIC`) to prioritize client's face and Azu's hands.
     - Level bio photo horizon with Nam Nidhan Kaur (`IMG_1994.HEIC`, -1.5° counter-clockwise rotation).
     - Correct Valledupar postal code to `200001` in Section 07 (Contacto).
+- [x] **Slice 3.5 (`v1.1-kundalini-volver-a-ti`, `#6`, `#11`–`#15`): Kundalini Hub, «Volver a ti», Disclaimer Gate & Polish** `[IN REVIEW · feat/kundalini-routes-issue-6]`
+  - Add `/kundalini/`, `/volver-a-ti/`, `/descargo/`, and `404.html` static routes with shared build-time partials (`header.html`, `footer.html`, `whatsapp-fab.html`) and `#inscripcion` disclaimer gate (`volver-a-ti.js`).
+  - Self-host `latin` `.woff2` fonts (`public/fonts/` + `@font-face` in `src/style.css`), add `twitter:card`, explicit image dimensions, and `@view-transition` under `prefers-reduced-motion: no-preference`.
+  - Apply WCAG AA contrast/accessibility foundations (`<main id="main">` skip link, `bg-ivory/95` sticky header, `--color-gold: #7d5d28`, `bg-[#146c3c]` FAB) and `/volver-a-ti/` UX polish (hero mobile-first order, pull-quote, 2-col checklist, sequential `01–06` timeline, accessible 4-tab explorer with `hidden="until-found"`/`beforematch`, Programa 2 highlight + grouped inclusions, 5+7 contraindications split, arched `/img/azu-hero.jpg` bio).
 - [ ] **Slice 4: Acerca de Seva Surpreet Kaur, Filosofía, Telegram Contact Bot & Launch QA**
   - **Prerequisite / Blocker:** Transcode namasté bio photo `IMG_1994.HEIC` to web-optimized `.webp` *(completed ahead of schedule)*.
   - Standardize all social media and channel icons using official `simple-icons` vectors with unified $24\times 24$ geometry and `currentColor` styling.
