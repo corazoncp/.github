@@ -18,9 +18,8 @@ The initiative bridges personal accompaniment, energetic body therapies, conscio
 | Repository | Status | Purpose | Primary Channel / Target |
 | :--- | :--- | :--- | :--- |
 | [`.github`](./) | **Active Hub** | Organization hub, shared discovery, specs, and roadmap | GitHub Org Profile / Gitea `.profile` mirror |
-| [`corazoncp-landing`](https://github.com/corazoncp/corazoncp-landing) | **In Progress** | Public-facing landing page (Slices 1–5) | Static Web / Cloudflare Pages |
-| [`zoom-sched-poc`](https://github.com/corazoncp/zoom-sched-poc) | **POC / In Review** | 3-screen Zoom Server-to-Server OAuth scheduling proof-of-concept | Single-container Flask / Homelab |
-| `corazoncp-api` | *Deferred* | Future appointment scheduling engine & calendar integration | FastAPI Backend (Milestone 2) |
+| [`corazoncp-landing`](https://github.com/corazoncp/corazoncp-landing) | **Active** | Public multi-page site (`v1.x`) and serverless checkout/booking API (`v2.0` Cloudflare Pages Functions + D1 + R2) | Cloudflare Pages (`elcorazoncomoportal.com`) |
+| [`zoom-sched-poc`](https://github.com/corazoncp/zoom-sched-poc) | **POC / Reference** | 3-screen Zoom Server-to-Server OAuth scheduling POC & OAuth/REST reference for `v2.0` | Single-container Flask / Homelab |
 
 - **Organization Kanban Board:** [El Corazón como Portal — Roadmap](https://github.com/orgs/corazoncp/projects/1)
 
